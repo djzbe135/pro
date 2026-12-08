@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HNM Solution - ERP Management</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Écran de Connexion (Affiché par défaut) -->
+    <div id="login-page" class="page active">
+        <div class="login-container">
+            <div class="login-card">
+                <div class="logo">HNM <span>Solution</span></div>
+                <h2>Connexion</h2>
+                <form id="login-form">
+                    <input type="text" placeholder="Email" required>
+                    <input type="password" placeholder="Mot de passe" required>
+                    <button type="submit" class="btn-primary">Se connecter</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interface Principale (Masquée par défaut) -->
+    <div id="main-app" class="hidden">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">HNM <span>Solution</span></div>
+            </div>
+            <ul class="nav-links">
+                <li class="active" data-page="dashboard"><i class="fas fa-th-large"></i> <span>Dashboard</span></li>
+                <li data-page="consultants"><i class="fas fa-users"></i> <span>Consultants</span></li>
+                <li data-page="skills"><i class="fas fa-tools"></i> <span>Compétences</span></li>
+                <li data-page="clients"><i class="fas fa-briefcase"></i> <span>Clients</span></li>
+                <li data-page="missions"><i class="fas fa-tasks"></i> <span>Missions</span></li>
+                <li data-page="assignments"><i class="fas fa-calendar-alt"></i> <span>Affectations</span></li>
+                <li data-page="users"><i class="fas fa-user-shield"></i> <span>Utilisateurs</span></li>
+                <li data-page="settings"><i class="fas fa-cog"></i> <span>Paramètres</span></li>
+            </ul>
+            <div class="sidebar-footer">
+                <button id="logout-btn"><i class="fas fa-sign-out-alt"></i> Déconnexion</button>
+            </div>
+        </nav>
+
+        <!-- Contenu Principal -->
+        <main class="main-content">
+            <header class="topbar">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Rechercher un consultant, une mission...">
+                </div>
+                <div class="topbar-actions">
+                    <div class="notification-icon"><i class="fas fa-bell"></i><span class="badge">3</span></div>
+                    <div class="user-profile">
+                        <span>Admin HNM</span>
+                        <img src="https://ui-avatars.com/api/?name=Admin+HNM&background=0D8ABC&color=fff" alt="Profile">
+                    </div>
+                </div>
+            </header>
+
+            <section id="content-area">
+                <!-- Le contenu des pages sera injecté ici par JS -->
+            </section>
+        </main>
+    </div>
+
+    <!-- Modale Générique -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 id="modal-title">Titre</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div id="modal-body"></div>
+            <div class="modal-footer">
+                <button class="btn-secondary" id="modal-cancel">Annuler</button>
+                <button class="btn-primary" id="modal-confirm">Confirmer</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
