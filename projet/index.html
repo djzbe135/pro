@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HNM Solution - ERP Management</title>
+    <title>HNM Solution — Gestion des talents</title>
     <link rel="stylesheet" href="style.css">
     <!-- Font Awesome pour les icônes -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -17,7 +17,7 @@
                 <div class="logo">HNM <span>Solution</span></div>
                 <h2>Connexion</h2>
                 <form id="login-form">
-                    <input type="text" placeholder="Email" required>
+                    <input type="email" placeholder="Email" required>
                     <input type="password" placeholder="Mot de passe" required>
                     <button type="submit" class="btn-primary">Se connecter</button>
                 </form>
@@ -71,15 +71,15 @@
 
     <!-- Modale Générique -->
     <div id="modal-overlay" class="modal-overlay hidden">
-        <div class="modal">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
             <div class="modal-header">
                 <h3 id="modal-title">Titre</h3>
-                <button class="close-modal">&times;</button>
+                <button class="close-modal" type="button" aria-label="Fermer">&times;</button>
             </div>
             <div id="modal-body"></div>
             <div class="modal-footer">
-                <button class="btn-secondary" id="modal-cancel">Annuler</button>
-                <button class="btn-primary" id="modal-confirm">Confirmer</button>
+                <button class="btn-secondary" id="modal-cancel" type="button">Annuler</button>
+                <button class="btn-primary" id="modal-confirm" type="button">Enregistrer</button>
             </div>
         </div>
     </div>
