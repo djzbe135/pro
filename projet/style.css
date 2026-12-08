@@ -217,6 +217,7 @@ tbody tr:hover { background: #fafbfe; }
 .category-chip { background: #eef2ff; color: #4b63b9; }
 .person-cell, .company-cell, .technology-cell { display: flex; align-items: center; gap: 10px; }
 .person-cell img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
+.person-avatar { width: 34px; height: 34px; flex: 0 0 34px; border-radius: 50%; display: grid; place-items: center; background: #edf2ff; color: #4967cf; font-weight: 700; }
 .company-avatar, .technology-icon { width: 34px; height: 34px; flex: 0 0 34px; border-radius: 9px; display: grid; place-items: center; color: #4967cf; background: #eef2ff; font-weight: 700; }
 .technology-icon { color: #697a98; background: #f1f4f8; }
 .row-actions { display: flex; gap: 5px; }
@@ -272,6 +273,14 @@ tbody tr:hover { background: #fafbfe; }
 .detail-list { list-style: none; }
 .detail-list li { padding: 9px 0; border-bottom: 1px solid var(--border-color); color: #39475e; font-size: .88rem; }
 .detail-list li span { float: right; color: #8490a2; font-size: .8rem; }
+.profile-tabs { margin: -4px 0 20px; display: flex; gap: 5px; overflow-x: auto; border-bottom: 1px solid var(--border-color); }
+.profile-tab { padding: 10px 12px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--text-muted); font-size: .84rem; font-weight: 650; white-space: nowrap; }
+.profile-tab:hover, .profile-tab.active { color: var(--light-blue); }
+.profile-tab.active { border-bottom-color: var(--light-blue); }
+.profile-tab-content { min-height: 150px; color: #39475e; font-size: .9rem; }
+.profile-skill-list { list-style: none; display: flex; flex-wrap: wrap; gap: 9px; }
+.profile-edit-action { margin-top: 20px; padding-top: 15px; border-top: 1px solid var(--border-color); display: flex; justify-content: flex-end; }
+.form-hint { color: var(--text-muted); font-size: .8rem; }
 
 @media (max-width: 900px) {
     .sidebar { width: 220px; flex-basis: 220px; }
@@ -300,6 +309,7 @@ tbody tr:hover { background: #fafbfe; }
     .table-container { padding: 15px; }
     .summary-strip { gap: 18px; padding: 13px; }
     .summary-strip > div { flex-direction: column; gap: 2px; }
+    .profile-tab { padding: 9px 10px; font-size: .78rem; }
     .form-grid, .detail-grid { grid-template-columns: 1fr; }
     .form-field.full-width, .detail-grid .full-width { grid-column: auto; }
     .login-card { padding: 30px 24px; }
